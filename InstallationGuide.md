@@ -1,4 +1,5 @@
-1. PafWeb client portlet is a simple tool that allows easy access to the PafWeb web-application in a portal environment.
+
+1.  PafWeb client portlet is a simple tool that allows easy access to the PafWeb web-application in a portal environment.
 
 # PafWeb client 
 
@@ -12,7 +13,7 @@ PafWeb client depends on the "Patient context" portlet for initiating search and
 PafWeb client is a normal portlet.
 However, it is governed by portlet event from the "Patient context" portlet. These event object classes has to be deployed separately, and are marked as provided in the Maven build. 
 
-  * Verify that the [Patient context portlet](http://code.google.com/p/oppna-program-healthcare-context/wiki/PatientContextInstallationGuide?ts#1274800546&updated#PatientContextInstallationGuide) is installed and working.
-	  * Navigate to the portlet war file viewer/modules/portlet
-	  * Copy paf-web-viewer-module-portlet.war to <liferay_home>/deploy
-	  * Verify that WEB-INF/classes/security.properties are correctly configured.
+  * Verify that the [Patient context portlet](https://github.com/Vastra-Gotalandsregionen/oppna-program-healthcare-context/wiki/PatientContextInstallationGuide?ts#1274800546&updatedPatientContextInstallationGuide ) is installed and working.
+  * Navigate to the portlet war file 'viewer/modules/portlet'
+  * Copy 'paf-web-viewer-module-portlet.war' to '<liferay_home>/deploy'
+  * Verify that 'WEB-INF/classes/security.properties' are correctly configured.
